@@ -1,0 +1,20 @@
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# ChromaDB
+data/vector_db/
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
