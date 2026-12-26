@@ -10,3 +10,4 @@ google-genai
 python-dotenv
 fastapi
 uvicorn[standard]
+tokenizers<1.0
