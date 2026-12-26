@@ -1,5 +1,12 @@
+# pymupdf
+# sentence-transformers
+# chromadb
+# google-genai
+# python-dotenv
 pymupdf
 sentence-transformers
 chromadb
 google-genai
 python-dotenv
+fastapi
+uvicorn[standard]
