@@ -1,4 +1,5 @@
 import { useRef, useState } from 'react';
+import './ChatInput.css';
 
 function ChatInput({ onSendMessage, isLoading }) {
   const [question, setQuestion] = useState('');

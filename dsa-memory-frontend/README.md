@@ -7,15 +7,22 @@ A simple, clean, and responsive React (Vite) chatbot frontend for the **DSA Know
 ```text
 src/
   components/
-    ChatInput.jsx      # Bottom input box with Enter-to-send and Send button
-    ChatWindow.jsx     # Scrollable message list, loading state, empty state, and error banner
-    MessageBubble.jsx  # Rounded user and AI messages with PDF source citations
-    Sidebar.jsx        # "DSA Memory" branding, Clear Chat button, and backend health status
+    ChatInput.jsx/.css       # Message composer and its styles
+    ChatWindow.jsx/.css      # Conversation view and empty/loading/error states
+    MessageBubble.jsx/.css   # User/assistant messages and PDF citations
+    MobileHeader.jsx/.css    # Compact navigation for mobile screens
+    Sidebar.jsx/.css         # Branding, theme toggle, chat controls, backend status
+  hooks/
+    useBackendHealth.js      # Backend status and health checks
+    useChat.js               # Conversation state and message sending
+    useTheme.js              # Persistent light/dark theme selection
   services/
-    api.js             # Fetch helpers for GET /health and POST /api/chat
-  App.jsx              # Main layout and React state
-  App.css              # Light-themed responsive styles
-  main.jsx             # App entry point
+    api.js                   # Fetch helpers for GET /health and POST /api/chat
+  styles/
+    theme.css                # Orange Soft design tokens and global styles
+  App.jsx                    # Composes the app layout and UI
+  App.css                    # Main responsive layout
+  main.jsx                   # App entry point
 ```
 
 ## API Contract

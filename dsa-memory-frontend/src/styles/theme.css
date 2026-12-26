@@ -1,0 +1,98 @@
+:root {
+  color-scheme: light;
+  --bg-page: #faf9f5;
+  --bg-sidebar: #ede9de;
+  --bg-surface: #ffffff;
+  --bg-user-bubble: #e9e6dc;
+  --bg-hover: #ded8c4;
+  --bg-source: #ede9de;
+  --bg-error: #f9e8e2;
+  --bg-error-hover: #f1d5c9;
+  --bg-disabled: #dad9d4;
+
+  --text-primary: #3d3929;
+  --text-secondary: #535146;
+  --text-muted: #83827d;
+  --text-error: #9c4328;
+  --text-on-accent: #ffffff;
+  --text-disabled: #ffffff;
+
+  --border-light: #dad9d4;
+  --border-strong: #b4b2a7;
+  --border-hover: #83827d;
+  --border-error: #e4b8a8;
+
+  --accent-primary: #c96442;
+  --accent-primary-hover: #b05730;
+  --status-online: #2f8f5b;
+  --status-offline: #d14f45;
+  --status-checking: #c2812e;
+
+  --sidebar-width: 280px;
+  --chat-max-width: 760px;
+  --radius-sm: 1.25rem;
+  --radius-md: 1.5rem;
+  --radius-lg: 2rem;
+}
+
+.app-layout[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg-page: #262624;
+  --bg-sidebar: #1b1b19;
+  --bg-surface: #30302e;
+  --bg-user-bubble: #3e3e38;
+  --bg-hover: #3e3e38;
+  --bg-source: #30302e;
+  --bg-error: #402a25;
+  --bg-error-hover: #53342c;
+  --bg-disabled: #52514a;
+
+  --text-primary: #faf9f5;
+  --text-secondary: #c3c0b6;
+  --text-muted: #b7b5a9;
+  --text-error: #f3b29b;
+  --text-on-accent: #ffffff;
+  --text-disabled: #b7b5a9;
+
+  --border-light: #3e3e38;
+  --border-strong: #52514a;
+  --border-hover: #77766d;
+  --border-error: #70463a;
+
+  --accent-primary: #d97757;
+  --accent-primary-hover: #b05730;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: Ubuntu, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+textarea {
+  font-family: inherit;
+}
+
+button:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}

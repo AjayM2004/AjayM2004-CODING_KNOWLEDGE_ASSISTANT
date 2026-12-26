@@ -18,3 +18,9 @@ app.add_middleware(
 )
 
 app.include_router(router)
+from fastapi.staticfiles import StaticFiles
+from api.config import BASE_DIR
+
+DIST = BASE_DIR / "dsa-memory-frontend" / "dist"
+if DIST.is_dir():
+    app.mount("/", StaticFiles(directory=DIST, html=True), name="frontend")

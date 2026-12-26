@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
 import MessageBubble from './MessageBubble';
+import './ChatWindow.css';
 
 const STARTER_PROMPTS = [
   'Explain my previous solution',

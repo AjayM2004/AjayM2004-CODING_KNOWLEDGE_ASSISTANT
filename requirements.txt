@@ -4,7 +4,7 @@
 # google-genai
 # python-dotenv
 pymupdf
-sentence-transformers
+# sentence-transformers
 chromadb
 google-genai
 python-dotenv

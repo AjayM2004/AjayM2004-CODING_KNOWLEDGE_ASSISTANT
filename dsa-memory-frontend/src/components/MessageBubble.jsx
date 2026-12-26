@@ -1,3 +1,5 @@
+import './MessageBubble.css';
+
 function MessageBubble({ message }) {
   const isUser = message.role === 'user';
   const hasSources = Array.isArray(message.sources) && message.sources.length > 0;
@@ -21,11 +23,11 @@ function MessageBubble({ message }) {
 
         {!isUser && hasSources && (
           <div className="message-sources" aria-label="PDF source references">
-            <span className="sources-label">Sources</span>
+           <span className="source-filename">{source.source}</span>
             <ul className="sources-list">
               {message.sources.map((source, index) => (
                 <li
-                  key={`${source.pdf}-${source.page}-${index}`}
+                  key={`${source.source}-${source.page}-${index}`}
                   className="source-item"
                 >
                   <svg
