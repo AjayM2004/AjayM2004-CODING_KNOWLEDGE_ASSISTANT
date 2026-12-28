@@ -1,13 +1,21 @@
+# # pymupdf
+# # sentence-transformers
+# # chromadb
+# # google-genai
+# # python-dotenv
 # pymupdf
-# sentence-transformers
+# # sentence-transformers
 # chromadb
 # google-genai
 # python-dotenv
+# fastapi
+# uvicorn[standard]
+# tokenizers<1.0
 pymupdf
-# sentence-transformers
 chromadb
 google-genai
 python-dotenv
 fastapi
 uvicorn[standard]
 tokenizers<1.0
+python-multipart

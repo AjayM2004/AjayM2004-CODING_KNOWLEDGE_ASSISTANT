@@ -217,3 +217,28 @@
     inset: 0;
   }
 }
+.clear-chat-btn,
+.manage-pdfs-btn,
+.theme-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.clear-chat-btn:hover:not(:disabled),
+.manage-pdfs-btn:hover,
+.theme-toggle-btn:hover {
+  border-color: var(--border-hover);
+  background-color: var(--bg-hover);
+}
